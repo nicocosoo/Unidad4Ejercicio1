@@ -12,25 +12,25 @@ public class Calculadora_Act4 {
         System.out.println("Introduce el segundo numero: ");
         int numero2=scanner.nextInt();
         
-        int resultadosuma=numero1+numero2;
-        int resultadoresta=numero1-numero2;
-        int resultadomult=numero1*numero2;
-        int resultadodiv=numero1/numero2;
+        int ressuma=numero1+numero2;
+        int resresta=numero1-numero2;
+        int resmult=numero1*numero2;
+        int resdiv=numero1/numero2;
         
         System.out.println("Elige una operacion (+, -, *, /)");
         String operacion=scanner.next();
         switch(operacion){
             case"+":
-                System.out.println("El resultado de la suma es: "+resultadosuma);
+                System.out.println("El resultado de la suma es: "+ressuma);
                 break;
             case"-":
-                System.out.println("El resultado de la resta es: "+resultadoresta);
+                System.out.println("El resultado de la resta es: "+resresta);
                 break;
             case"*":
-                System.out.println("El resultado de la multiplicacion es: "+resultadomult);
+                System.out.println("El resultado de la multiplicacion es: "+resmult);
                 break;
             case"/":
-                System.out.println("El resultado de la multiplicacion es: "+resultadodiv);
+                System.out.println("El resultado de la multiplicacion es: "+resdiv);
                 break;
             default:
                 System.out.println("Operacion no valida");
